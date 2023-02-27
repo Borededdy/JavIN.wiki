@@ -3,7 +3,7 @@ Note that you can modify the error text by editing the
 ```java
 System.err.println("");
 ```
-file.
+in the JavIN.java file.
 
 ### Error 101
 
