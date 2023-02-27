@@ -1,4 +1,4 @@
 Welcome to the JavIN wiki!
 
 Index:
-- Error Codes
+- [Error Codes](https://github.com/Borededdy/JavIN/wiki/Error-Codes)
